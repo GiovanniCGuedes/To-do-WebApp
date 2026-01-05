@@ -52,7 +52,7 @@ body {
 }
 
 #task-form input {
-    width: 100%;
+    width: 90%;
     padding: 10px;
     border: 1px solid #d1d5db;
     border-radius: 6px;
@@ -69,7 +69,7 @@ body {
 #task-form textarea {
     resize: vertical;
     min-height: 80px;
-    width: 100%;
+    width: 90%;
     padding: 10px;
     border: 1px solid #d1d5db;
     border-radius: 6px;
@@ -84,7 +84,7 @@ body {
 }
 
 #task-form select {
-    width: 100%;
+    width: 93%;
     padding: 10px;
     border: 1px solid #d1d5db;
     border-radius: 6px;
